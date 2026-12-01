@@ -1,0 +1,8 @@
+function Course(){
+    return(
+      <h1 className="text-3xl font-bold text-blue-600">
+        This is Course page
+      </h1>
+    )
+}
+export default Course
